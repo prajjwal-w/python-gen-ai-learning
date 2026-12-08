@@ -7,7 +7,9 @@ authors = [
     { name = "Prajjwal.Walchale", email = "prajjwal.walchale.ext@omnenest.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
 gen-ai-python = "gen_ai_python:main"
